@@ -1,0 +1,15 @@
+# Core dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-dotenv==1.0.0
+
+# Streamlit UI
+streamlit==1.30.0
+requests==2.31.0
+
+# IBM watsonx.ai (Required)
+ibm-watson-machine-learning>=1.0.335
+
+# Development
+pytest==7.4.4
